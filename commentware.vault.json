@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "secrets": {
+    ".env.github-app": ["COMMENTWARE_GITHUB_APP_KEY"]
+  },
+  "commands": [
+    { "run": "git push origin main", "from": [".env.github-app"], "for": "10m" }
+  ]
+}
